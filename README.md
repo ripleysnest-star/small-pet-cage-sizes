@@ -42,3 +42,8 @@ Sizes are as each maker publishes them, read on the date given. Makers change pr
 Read by Bruxlings from each maker's own product page, linked in every row. The list is kept up to date in the checker at [bruxlings.com/pages/cage-checker](https://bruxlings.com/pages/cage-checker); this table is a copy taken on 18 November 2026.
 
 Spotted something wrong, or a cage we should add? Open an issue.
+
+## Related guides from Bruxlings
+
+- [Rat cage setup guide](https://bruxlings.com/pages/rat-cage-setup-guide): cage size, bar spacing, bedding and layout for two or more rats.
+- [Rat care hub](https://bruxlings.com/collections/rat-care-hub): Bruxlings rat guides with the hides, shelves and foraging pieces for the cage.
